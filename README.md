@@ -4,6 +4,18 @@ Dashboard em Power BI de uma rede fictícia de lojas de eletrônicos, com vendas
 
 > Os dados são **fictícios** e vêm do material de estudo do curso de Power BI da Hashtag Treinamentos. O relatório foi montado por mim durante o curso, como estudo.
 
+![Página Geral](imagens/02-geral.png)
+
+## Telas
+
+| Capa | Análises |
+|---|---|
+| ![Capa](imagens/01-capa.png) | ![Análises](imagens/03-analises.png) |
+
+**Devoluções**
+
+![Devoluções](imagens/04-devolucoes.png)
+
 ## Arquivo
 
 - `Hashtag Eletro.pbix`: abra no [Power BI Desktop](https://www.microsoft.com/power-platform/products/power-bi/desktop) (gratuito). Os dados já estão dentro do arquivo.
