@@ -1,0 +1,8 @@
+# Arquivos temporarios do Power BI
+~$*
+*.pbix.bak
+.pbi/
+
+# Windows
+Thumbs.db
+desktop.ini
